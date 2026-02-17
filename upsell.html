@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><title>Oferta Especial</title>
+<style>body{font-family:sans-serif;max-width:600px;margin:2rem auto;text-align:center}
+.btn{background:#2ed573;color:white;padding:1rem 2rem;border:none;border-radius:0.5rem;margin:0.5rem;cursor:pointer}</style>
+</head>
+<body>
+<h2>🎁 ¡Espera! Oferta Exclusiva</h2>
+<div style="border:3px solid #ffa502;padding:2rem;border-radius:1rem">
+<h3>El Secreto de las Frutíferas en Macetas + Pack Premium</h3>
+<p><s>${precio_original}</s> <strong style="color:#ff4757">${precio_upsell}</strong></p>
+</div>
+<form method="POST" action="/api/accept-upsell">
+<input type="hidden" name="pau_id" value="1">
+<button type="submit" class="btn">✅ Sí, añadir por ${precio_upsell}</button>
+</form>
+<a href="/thank-you" style="color:#666;font-size:0.9rem">No, gracias</a>
+</body></html>
